@@ -1,18 +1,23 @@
 import { apiSlice } from "../api/apiSlice";
 
 export const authApi = apiSlice.injectEndpoints({
-  endpoints: (build) => ({
-    login: build.mutation({
-      query: (body) => ({
-        url: `/auth/login`,
+  endpoints: (builder) => ({
+    login: builder.mutation({
+      query: (credentials) => ({
+        url: "/auth/login",
         method: "POST",
-        headers: {
-          "Content-Type": "application/json"
-        },
-        body: body // auto convert to JSON data
-      })
-    })
-  })
+        body: credentials,
+      }),
+    }),
+    register: builder.mutation({
+      query: (userData) => ({
+        url: "/users",
+        method: "POST",
+        body: userData,
+      }),
+    }),
+  }),
+  overrideExisting: false,
 });
 
-export const { useLoginMutation } = authApi;
+export const { useLoginMutation, useRegisterMutation } = authApi;

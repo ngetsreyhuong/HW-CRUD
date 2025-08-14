@@ -70,8 +70,8 @@ export default function NavbarBasic() {
                   aria-haspopup="false"
                   className={({ isActive }) =>
                     isActive
-                      ? "flex items-center text-teal-500 gap-2 py-4 transition-colors duration-300 hover:text-emerald-500 focus:text-emerald-600 focus:outline-none focus-visible:outline-none lg:px-8"
-                      : "flex items-center gap-2 py-4 transition-colors duration-300 hover:text-emerald-500 focus:text-emerald-600 focus:outline-none focus-visible:outline-none lg:px-8"
+                      ? "flex items-center text-teal-500 gap-2 py-4 transition-colors duration-300 hover:text-teal-500 focus:text-teal-600 focus:outline-none focus-visible:outline-none lg:px-8"
+                      : "flex items-center gap-2 py-4 transition-colors duration-300 hover:text-teal-500 focus:text-teal-600 focus:outline-none focus-visible:outline-none lg:px-8"
                   }
                   to="/"
                 >
@@ -85,25 +85,55 @@ export default function NavbarBasic() {
                   aria-haspopup="false"
                   className={({ isActive }) =>
                     isActive
-                      ? "flex items-center text-teal-500 gap-2 py-4 transition-colors duration-300 hover:text-emerald-500 focus:text-emerald-600 focus:outline-none focus-visible:outline-none lg:px-8"
-                      : "flex items-center gap-2 py-4 transition-colors duration-300 hover:text-emerald-500 focus:text-emerald-600 focus:outline-none focus-visible:outline-none lg:px-8"
+                      ? "flex items-center text-teal-500 gap-2 py-4 transition-colors duration-300 hover:text-teal-500 focus:text-teal-600 focus:outline-none focus-visible:outline-none lg:px-8"
+                      : "flex items-center gap-2 py-4 transition-colors duration-300 hover:text-teal-500 focus:text-teal-600 focus:outline-none focus-visible:outline-none lg:px-8"
                   }
                   to="/products"
                 >
                   <span>Product</span>
                 </NavLink>
               </li>
+
+              <li role="none" className="flex items-stretch">
+                <NavLink
+                  role="menuitem"
+                  aria-current="page"
+                  aria-haspopup="false"
+                  className={({ isActive }) =>
+                    isActive
+                      ? "flex items-center text-teal-500 gap-2 py-4 transition-colors duration-300 hover:text-teal-500 focus:text-teal-600 focus:outline-none focus-visible:outline-none lg:px-8"
+                      : "flex items-center gap-2 py-4 transition-colors duration-300 hover:text-teal-500 focus:text-teal-600 focus:outline-none focus-visible:outline-none lg:px-8"
+                  }
+                  to="/createproducts"
+                >
+                  <span>Create Product</span>
+                </NavLink>
+              </li>
+
               <li role="none" className="flex items-center">
                 <NavLink
                   role="menuitem"
                   aria-current="page"
                   aria-haspopup="false"
-                  className="flex h-[40px] items-center gap-2 text-white rounded-md py-4 bg-emerald-500 transition-colors duration-300 hover:bg-emerald-600 focus:text-emerald-600 focus:outline-none focus-visible:outline-none lg:px-8"
+                  className="flex h-[40px] items-center gap-2 text-white rounded-md py-4 bg-teal-600 transition-colors duration-300 hover:bg-teal-600 focus:text-teal-600 focus:outline-none focus-visible:outline-none lg:px-8"
                   to="/login"
                 >
                   <span>Login</span>
                 </NavLink>
               </li>
+
+                <li role="none" className="flex items-center">
+                <NavLink
+                  role="menuitem"
+                  aria-current="page"
+                  aria-haspopup="false"
+                  className="flex h-[40px] items-center gap-2 text-white rounded-md py-4 bg-teal-600 transition-colors duration-300 hover:bg-teal-600 focus:text-teal-600 focus:outline-none focus-visible:outline-none lg:px-8 ml-2 "
+                  to="/register"
+                >
+                  <span>Register</span>
+                </NavLink>
+              </li>
+
             </ul>
           </nav>
         </div>

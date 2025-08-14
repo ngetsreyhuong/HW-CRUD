@@ -4,9 +4,9 @@ export default function Footer() {
   return (
     <>
       {/*<!-- Component: Primary Dark Theme Footer --> */}
-      <footer className="w-full text-emerald-200">
+      <footer className="w-full text-teal-200">
         {/*    <!-- Main footer --> */}
-        <div className="border-t border-emerald-600 bg-emerald-500 pb-12 pt-16 text-sm">
+        <div className="border-t border-teal-600 bg-teal-500 pb-12 pt-16 text-sm">
           <div className="container mx-auto px-6">
             <div className="grid grid-cols-4 gap-6 md:grid-cols-8 lg:grid-cols-12">
               <nav
@@ -23,7 +23,7 @@ export default function Footer() {
                   <li className="mb-2 leading-6">
                     <a
                       href="#"
-                      className="transition-colors duration-300 hover:text-emerald-100 focus:text-emerald-50"
+                      className="transition-colors duration-300 hover:text-teal-100 focus:text-teal-50"
                     >
                       Features
                     </a>
@@ -31,7 +31,7 @@ export default function Footer() {
                   <li className="mb-2 leading-6">
                     <a
                       href="#"
-                      className="transition-colors duration-300 hover:text-emerald-100 focus:text-emerald-50"
+                      className="transition-colors duration-300 hover:text-teal-100 focus:text-teal-50"
                     >
                       Customers
                     </a>
@@ -39,7 +39,7 @@ export default function Footer() {
                   <li className="mb-2 leading-6">
                     <a
                       href="#"
-                      className="transition-colors duration-300 hover:text-emerald-100 focus:text-emerald-50"
+                      className="transition-colors duration-300 hover:text-teal-100 focus:text-teal-50"
                     >
                       Why us?
                     </a>
@@ -47,7 +47,7 @@ export default function Footer() {
                   <li className="mb-2 leading-6">
                     <a
                       href="#"
-                      className="transition-colors duration-300 hover:text-emerald-100 focus:text-emerald-50"
+                      className="transition-colors duration-300 hover:text-teal-100 focus:text-teal-50"
                     >
                       Pricing
                     </a>
@@ -68,7 +68,7 @@ export default function Footer() {
                   <li className="mb-2 leading-6">
                     <a
                       href="#"
-                      className="transition-colors duration-300 hover:text-emerald-100 focus:text-emerald-50"
+                      className="transition-colors duration-300 hover:text-teal-100 focus:text-teal-50"
                     >
                       Documentation
                     </a>
@@ -76,7 +76,7 @@ export default function Footer() {
                   <li className="mb-2 leading-6">
                     <a
                       href="#"
-                      className="transition-colors duration-300 hover:text-emerald-100 focus:text-emerald-50"
+                      className="transition-colors duration-300 hover:text-teal-100 focus:text-teal-50"
                     >
                       Training
                     </a>
@@ -84,7 +84,7 @@ export default function Footer() {
                   <li className="mb-2 leading-6">
                     <a
                       href="#"
-                      className="transition-colors duration-300 hover:text-emerald-100 focus:text-emerald-50"
+                      className="transition-colors duration-300 hover:text-teal-100 focus:text-teal-50"
                     >
                       System status
                     </a>
@@ -92,7 +92,7 @@ export default function Footer() {
                   <li className="mb-2 leading-6">
                     <a
                       href="#"
-                      className="transition-colors duration-300 hover:text-emerald-100 focus:text-emerald-50"
+                      className="transition-colors duration-300 hover:text-teal-100 focus:text-teal-50"
                     >
                       FAQ's
                     </a>
@@ -100,7 +100,7 @@ export default function Footer() {
                   <li className="mb-2 leading-6">
                     <a
                       href="#"
-                      className="transition-colors duration-300 hover:text-emerald-100 focus:text-emerald-50"
+                      className="transition-colors duration-300 hover:text-teal-100 focus:text-teal-50"
                     >
                       Help Center
                     </a>
@@ -121,7 +121,7 @@ export default function Footer() {
                   <li className="mb-2 leading-6">
                     <a
                       href="#"
-                      className="transition-colors duration-300 hover:text-emerald-100 focus:text-emerald-50"
+                      className="transition-colors duration-300 hover:text-teal-100 focus:text-teal-50"
                     >
                       About us
                     </a>
@@ -129,7 +129,7 @@ export default function Footer() {
                   <li className="mb-2 leading-6">
                     <a
                       href="#"
-                      className="transition-colors duration-300 hover:text-emerald-100 focus:text-emerald-50"
+                      className="transition-colors duration-300 hover:text-teal-100 focus:text-teal-50"
                     >
                       Careers
                     </a>
@@ -137,7 +137,7 @@ export default function Footer() {
                   <li className="mb-2 leading-6">
                     <a
                       href="#"
-                      className="transition-colors duration-300 hover:text-emerald-100 focus:text-emerald-50"
+                      className="transition-colors duration-300 hover:text-teal-100 focus:text-teal-50"
                     >
                       Leadership
                     </a>
@@ -145,7 +145,7 @@ export default function Footer() {
                   <li className="mb-2 leading-6">
                     <a
                       href="#"
-                      className="transition-colors duration-300 hover:text-emerald-100 focus:text-emerald-50"
+                      className="transition-colors duration-300 hover:text-teal-100 focus:text-teal-50"
                     >
                       Blog
                     </a>
@@ -153,7 +153,7 @@ export default function Footer() {
                   <li className="mb-2 leading-6">
                     <a
                       href="#"
-                      className="transition-colors duration-300 hover:text-emerald-100 focus:text-emerald-50"
+                      className="transition-colors duration-300 hover:text-teal-100 focus:text-teal-50"
                     >
                       Events
                     </a>
@@ -174,7 +174,7 @@ export default function Footer() {
                   <li className="mb-2 leading-6">
                     <a
                       href="#"
-                      className="transition-colors duration-300 hover:text-emerald-100 focus:text-emerald-50"
+                      className="transition-colors duration-300 hover:text-teal-100 focus:text-teal-50"
                     >
                       Contact
                     </a>
@@ -182,7 +182,7 @@ export default function Footer() {
                   <li className="mb-2 leading-6">
                     <a
                       href="#"
-                      className="transition-colors duration-300 hover:text-emerald-100 focus:text-emerald-50"
+                      className="transition-colors duration-300 hover:text-teal-100 focus:text-teal-50"
                     >
                       Support
                     </a>
@@ -190,7 +190,7 @@ export default function Footer() {
                   <li className="mb-2 leading-6">
                     <a
                       href="#"
-                      className="transition-colors duration-300 hover:text-emerald-100 focus:text-emerald-50"
+                      className="transition-colors duration-300 hover:text-teal-100 focus:text-teal-50"
                     >
                       Partners
                     </a>
@@ -198,7 +198,7 @@ export default function Footer() {
                   <li className="mb-2 leading-6">
                     <a
                       href="#"
-                      className="transition-colors duration-300 hover:text-emerald-100 focus:text-emerald-50"
+                      className="transition-colors duration-300 hover:text-teal-100 focus:text-teal-50"
                     >
                       Join research
                     </a>
@@ -210,7 +210,7 @@ export default function Footer() {
         </div>
 
         {/*    <!-- Subfooter --> */}
-        <div className="border-t border-emerald-700 bg-emerald-600 py-4 text-sm">
+        <div className="border-t border-teal-700 bg-teal-600 py-4 text-sm">
           <div className="container mx-auto px-6">
             <div className="grid grid-cols-4 gap-6 md:grid-cols-8 lg:grid-cols-12">
               <div className="col-span-2 md:col-span-4 lg:col-span-6">
@@ -227,7 +227,7 @@ export default function Footer() {
                   <li>
                     <a
                       href="javascript:void(0)"
-                      className="transition-colors duration-300 hover:text-emerald-100"
+                      className="transition-colors duration-300 hover:text-teal-100"
                     >
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
@@ -255,7 +255,7 @@ export default function Footer() {
                   <li>
                     <a
                       href="javascript:void(0)"
-                      className="transition-colors duration-300 hover:text-emerald-100"
+                      className="transition-colors duration-300 hover:text-teal-100"
                     >
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
@@ -281,7 +281,7 @@ export default function Footer() {
                   <li>
                     <a
                       href="javascript:void(0)"
-                      className="transition-colors duration-300 hover:text-emerald-100"
+                      className="transition-colors duration-300 hover:text-teal-100"
                     >
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
